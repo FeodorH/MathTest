@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:paddingLeft">40px</item>
+        <item name="android:paddingBottom">40px</item>
+        <item name="android:textSize">120sp</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">100</item>
+        <item name="android:shadowDy">100</item>
+        <item name="android:shadowRadius">100</item>
+        <item name="android:text">"Math test"</item>
+        <!-- Customize your theme here. -->
+<!--        <item name="colorPrimary">@color/colorPrimary</item>-->
+<!--        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>-->
+<!--        <item name="colorAccent">@color/colorAccent</item>-->
+    </style>
+
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BallFeaturesFragment"
+    android:id="@+id/ballFeaturesFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Проект:разработка приложения для подготовки к ЕГЭ по математике.\n\nОбласть иследования:информатика,математика.\n\nРазработчик:Холкин Фёдор Эдуардович,ученик 10-го класса МБОУ СОШ № 3.\n\nРуководитель проекта:Татьяна Михайловна Черненко."
+        android:layout_marginTop="16dp"
+        android:textSize="16sp"/>
+
+
+</FrameLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ballFeaturesFragment"
+        android:icon="@drawable/image_info"
+        android:title="Инфо" />
+    <item
+        android:id="@+id/rulesFragment"
+        android:icon="@drawable/rules_icon"
+        android:title="Техники решения" />
+</menu>
